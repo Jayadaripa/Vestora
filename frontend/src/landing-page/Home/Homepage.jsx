@@ -21,7 +21,7 @@ const Homepage = () => {
     <FAQ/>
     <CTA/>
     <Footer/>
-    <h1> HEllo</h1>
+    
    </>
   )
 }

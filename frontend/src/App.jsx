@@ -1,12 +1,21 @@
-import React from 'react'
+import React from "react";
+import { Routes, Route } from "react-router-dom";
+
+import Homepage from "./landing-page/Home/Homepage";
+import About from "./landing-page/About/About";
 
 const App = () => {
   return (
-    <div>
-      
-      <h1> Hello </h1>
-    </div>
-  )
-}
+    <Routes>
 
-export default App
+      {/* Home Page */}
+      <Route path="/" element={<Homepage />} />
+
+      {/* About Page */}
+      <Route path="/about" element={<About />} />
+
+    </Routes>
+  );
+};
+
+export default App;
