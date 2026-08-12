@@ -1,9 +1,36 @@
-import React from 'react'
+import React from "react";
 
-const Hello = () => {
+import AboutHero from "./AboutHero";
+import OurStory from "./OurStory";
+import Principles from "./Principles";
+import Creator from "./Creator";
+import WhyVerodha from "./WhyVerodha";
+import AboutCTA from "./AboutCTA";
+
+import "./About.css";
+import Navbar from "../Navbar";
+import Footer from "../Footer";
+
+const About = () => {
   return (
-    <div>Hello</div>
-  )
-}
+    <main className="about-page">
+        <Navbar/>
 
-export default Hello
+      <AboutHero />
+
+      <OurStory />
+
+      <Principles />
+
+      <Creator />
+
+      <WhyVerodha />
+
+      <AboutCTA />
+      <Footer/>
+
+    </main>
+  );
+};
+
+export default About;
