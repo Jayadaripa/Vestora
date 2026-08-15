@@ -98,7 +98,7 @@ const Navbar = () => {
 
           {/* Open Account */}
           <Link
-            to="/signup"
+            to="/Signup"
             className="px-6 py-3 rounded-md bg-[#00d09c] text-[#06100d] text-base font-bold hover:bg-[#00e6ad] transition"
           >
             Open Account
