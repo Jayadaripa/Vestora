@@ -5,6 +5,7 @@ import Homepage from "./landing-page/Home/Homepage";
 import About from "./landing-page/About/About";
 import Signup from "./landing-page/SignUp/Signup";
 import Support from "./landing-page/Support/Support";
+import Pricing from "./landing-page/Pricing/Pricing";
 
 const App = () => {
   return (
@@ -19,6 +20,8 @@ const App = () => {
         <Route path="/support" element={<Support />} />
 
         <Route path="/signup" element={<Signup />} />
+
+        <Route path="/pricing" element={<Pricing />} />
 
       </Routes>
 

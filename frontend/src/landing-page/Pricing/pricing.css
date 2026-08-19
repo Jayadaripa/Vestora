@@ -1,0 +1,1264 @@
+/* =====================================================
+   VERODHA PRICING PAGE
+   Dark green / black design
+===================================================== */
+
+.pricing-page {
+  --bg: #070b11;
+  --card: #0b111a;
+  --card-light: #0e151f;
+  --border: #202b38;
+  --border-light: #293646;
+  --text: #f5f7fa;
+  --muted: #8190a5;
+  --muted-light: #a5b0bf;
+  --green: #00d9a6;
+  --green-dark: #00b88b;
+
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+
+  font-family: Inter, Arial, sans-serif;
+
+  overflow: hidden;
+}
+
+.pricing-page * {
+  box-sizing: border-box;
+}
+
+.pricing-page button {
+  font-family: inherit;
+}
+
+/* =====================================================
+   COMMON
+===================================================== */
+
+.pricing-section-heading {
+  max-width: 750px;
+  margin-bottom: 50px;
+}
+
+.pricing-section-heading.center {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.pricing-section-heading > span {
+  display: inline-block;
+
+  padding: 7px 14px;
+
+  border: 1px solid rgba(0, 217, 166, 0.5);
+  border-radius: 50px;
+
+  color: var(--green);
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+.pricing-section-heading h2 {
+  margin: 22px 0 18px;
+
+  font-size: clamp(42px, 5vw, 64px);
+  line-height: 0.98;
+
+  letter-spacing: -2.5px;
+}
+
+.pricing-section-heading h2 strong {
+  color: var(--green);
+}
+
+.pricing-section-heading p {
+  color: var(--muted);
+
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.pricing-primary-btn,
+.pricing-secondary-btn {
+  padding: 14px 24px;
+
+  border-radius: 8px;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.pricing-primary-btn {
+  border: 1px solid var(--green);
+
+  background: var(--green);
+  color: #03110d;
+}
+
+.pricing-primary-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 12px 35px rgba(0, 217, 166, 0.18);
+}
+
+.pricing-secondary-btn {
+  border: 1px solid var(--border-light);
+
+  background: var(--card);
+  color: var(--text);
+}
+
+.pricing-secondary-btn:hover {
+  border-color: var(--green);
+}
+
+.pricing-primary-btn.full,
+.pricing-secondary-btn.full {
+  width: 100%;
+}
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.pricing-hero {
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding:
+    125px
+    30px
+    100px;
+
+  text-align: center;
+}
+
+.pricing-hero-badge {
+  display: inline-flex;
+
+  align-items: center;
+  gap: 9px;
+
+  padding: 8px 15px;
+
+  border: 1px solid rgba(0, 217, 166, 0.45);
+  border-radius: 50px;
+
+  color: var(--green);
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.live-dot {
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+
+  background: var(--green);
+
+  box-shadow:
+    0 0 12px var(--green);
+}
+
+.pricing-hero h1 {
+  margin: 30px 0 25px;
+
+  font-size: clamp(58px, 8vw, 100px);
+
+  line-height: 0.9;
+
+  letter-spacing: -5px;
+}
+
+.pricing-hero h1 span {
+  color: var(--green);
+}
+
+.pricing-hero > p {
+  max-width: 700px;
+
+  margin: 0 auto;
+
+  color: var(--muted);
+
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.pricing-hero-actions {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  margin-top: 35px;
+}
+
+.pricing-quick-stats {
+  display: flex;
+
+  max-width: 850px;
+
+  margin: 70px auto 0;
+
+  border:
+    1px solid var(--border);
+
+  border-radius: 12px;
+
+  background:
+    linear-gradient(
+      145deg,
+      #0c121b,
+      #090e15
+    );
+}
+
+.quick-stat {
+  flex: 1;
+
+  padding: 25px;
+
+  border-right:
+    1px solid var(--border);
+}
+
+.quick-stat:last-child {
+  border-right: none;
+}
+
+.quick-stat strong {
+  display: block;
+
+  margin-bottom: 6px;
+
+  color: var(--green);
+
+  font-size: 27px;
+}
+
+.quick-stat span {
+  color: #66758a;
+
+  font-size: 11px;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.7px;
+}
+
+/* =====================================================
+   PRODUCT PRICING
+===================================================== */
+
+.product-pricing-section {
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding: 100px 30px;
+}
+
+.product-tabs {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 12px;
+
+  margin-bottom: 15px;
+}
+
+.product-tab {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 18px;
+
+  border:
+    1px solid var(--border);
+
+  border-radius: 9px;
+
+  background: var(--card);
+
+  color: var(--muted);
+
+  cursor: pointer;
+
+  transition:
+    0.2s ease;
+}
+
+.product-tab:hover {
+  border-color: var(--green);
+}
+
+.product-tab.active {
+  border-color: var(--green);
+
+  background:
+    rgba(0, 217, 166, 0.055);
+
+  color: white;
+}
+
+.product-tab-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 38px;
+  height: 38px;
+
+  border-radius: 9px;
+
+  background:
+    rgba(0, 217, 166, 0.1);
+
+  color: var(--green);
+
+  font-size: 18px;
+}
+
+.product-pricing-card {
+  padding: 35px;
+
+  border:
+    1px solid var(--border);
+
+  border-radius: 13px;
+
+  background: var(--card);
+}
+
+.product-main-info {
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+}
+
+.large-product-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  min-width: 65px;
+  height: 65px;
+
+  border-radius: 12px;
+
+  background:
+    rgba(0, 217, 166, 0.1);
+
+  color: var(--green);
+
+  font-size: 26px;
+}
+
+.product-main-info h3 {
+  margin: 0 0 5px;
+
+  font-size: 25px;
+}
+
+.product-main-info h4 {
+  margin: 0 0 8px;
+
+  color: var(--green);
+
+  font-size: 14px;
+}
+
+.product-main-info p {
+  margin: 0;
+
+  color: var(--muted);
+
+  line-height: 1.6;
+}
+
+.product-pricing-content {
+  display: flex;
+
+  justify-content: space-between;
+
+  gap: 50px;
+
+  margin-top: 35px;
+
+  padding-top: 25px;
+
+  border-top:
+    1px solid var(--border);
+}
+
+.product-feature-list {
+  flex: 1;
+}
+
+.product-feature {
+  padding: 9px 0;
+
+  color: var(--muted-light);
+}
+
+.product-feature span {
+  margin-right: 10px;
+
+  color: var(--green);
+}
+
+.product-charge {
+  min-width: 230px;
+
+  padding-left: 35px;
+
+  border-left:
+    1px solid var(--border);
+}
+
+.product-charge > span {
+  color: #68778b;
+
+  font-size: 12px;
+}
+
+.product-charge strong {
+  display: block;
+
+  margin: 10px 0;
+
+  color: var(--green);
+
+  font-size: 38px;
+}
+
+.product-charge small {
+  color: #64748b;
+}
+
+/* =====================================================
+   PLANS
+===================================================== */
+
+.pricing-plans-section {
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding: 100px 30px;
+}
+
+.pricing-plans-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 16px;
+}
+
+.pricing-plan-card {
+  position: relative;
+
+  padding: 32px;
+
+  border:
+    1px solid var(--border);
+
+  border-radius: 13px;
+
+  background: var(--card);
+}
+
+.pricing-plan-card.featured {
+  border-color: var(--green);
+
+  box-shadow:
+    0 0 50px
+    rgba(0, 217, 166, 0.06);
+}
+
+.popular-label {
+  position: absolute;
+
+  top: -12px;
+  right: 22px;
+
+  padding: 6px 11px;
+
+  border-radius: 20px;
+
+  background: var(--green);
+
+  color: #03110d;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 0.5px;
+}
+
+.pricing-plan-card h3 {
+  margin: 0;
+
+  font-size: 25px;
+}
+
+.plan-description {
+  min-height: 50px;
+
+  color: var(--muted);
+
+  line-height: 1.6;
+}
+
+.plan-price {
+  margin-top: 25px;
+
+  color: var(--green);
+
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.plan-price-text {
+  display: block;
+
+  margin-bottom: 25px;
+
+  color: #64748b;
+
+  font-size: 11px;
+}
+
+.plan-line {
+  height: 1px;
+
+  margin: 28px 0;
+
+  background: var(--border);
+}
+
+.pricing-plan-card h4 {
+  color: #8391a4;
+
+  font-size: 12px;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1px;
+}
+
+.pricing-plan-card ul {
+  padding: 0;
+
+  list-style: none;
+}
+
+.pricing-plan-card li {
+  padding: 9px 0;
+
+  color: var(--muted-light);
+}
+
+.pricing-plan-card li span {
+  margin-right: 9px;
+
+  color: var(--green);
+}
+
+/* =====================================================
+   COMPARISON
+===================================================== */
+
+.comparison-section {
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding: 100px 30px;
+}
+
+.comparison-wrapper {
+  overflow-x: auto;
+
+  border:
+    1px solid var(--border);
+
+  border-radius: 13px;
+}
+
+.comparison-table {
+  width: 100%;
+
+  border-collapse: collapse;
+
+  min-width: 700px;
+}
+
+.comparison-table th,
+.comparison-table td {
+  padding: 18px 22px;
+
+  border-bottom:
+    1px solid var(--border);
+
+  text-align: center;
+}
+
+.comparison-table th {
+  background: #0d141e;
+
+  color: white;
+
+  font-size: 13px;
+}
+
+.comparison-table th:first-child,
+.comparison-table td:first-child {
+  text-align: left;
+}
+
+.comparison-table td {
+  color: var(--muted);
+}
+
+.comparison-table tr:last-child td {
+  border-bottom: none;
+}
+
+.highlight-column {
+  background:
+    rgba(0, 217, 166, 0.035);
+}
+
+.comparison-check {
+  color: var(--green);
+
+  font-weight: 700;
+}
+
+.comparison-dash {
+  color: #3b4654;
+}
+
+/* =====================================================
+   BROKERAGE CALCULATOR
+===================================================== */
+
+.brokerage-section {
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding: 100px 30px;
+}
+
+.brokerage-content {
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  align-items: center;
+
+  gap: 80px;
+}
+
+.calculator-benefit {
+  margin-top: 15px;
+
+  color: var(--muted-light);
+}
+
+.calculator-benefit span {
+  margin-right: 10px;
+
+  color: var(--green);
+}
+
+.calculator-card {
+  padding: 30px;
+
+  border:
+    1px solid var(--border);
+
+  border-radius: 14px;
+
+  background: var(--card);
+}
+
+.calculator-card-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: flex-start;
+
+  margin-bottom: 25px;
+}
+
+.calculator-card-header > div > span {
+  color: #66758a;
+
+  font-size: 10px;
+
+  letter-spacing: 1px;
+}
+
+.calculator-card-header h3 {
+  margin: 8px 0 0;
+
+  color: var(--green);
+
+  font-size: 35px;
+}
+
+.calculator-live {
+  padding: 5px 10px;
+
+  border:
+    1px solid var(--green);
+
+  border-radius: 20px;
+
+  color: var(--green);
+
+  font-size: 9px;
+}
+
+.calculator-card label {
+  display: block;
+
+  margin: 18px 0 7px;
+
+  color: #738196;
+
+  font-size: 12px;
+}
+
+.calculator-input {
+  display: flex;
+
+  align-items: center;
+
+  border:
+    1px solid var(--border-light);
+
+  border-radius: 7px;
+
+  background: #070b11;
+}
+
+.calculator-input span {
+  padding-left: 14px;
+
+  color: var(--green);
+}
+
+.calculator-input input {
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+
+  outline: none;
+
+  background: transparent;
+
+  color: white;
+
+  font-size: 15px;
+}
+
+.calculator-options {
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 9px;
+}
+
+.calculator-options button {
+  padding: 12px;
+
+  border:
+    1px solid var(--border-light);
+
+  border-radius: 7px;
+
+  background: #070b11;
+
+  color: var(--muted);
+
+  cursor: pointer;
+}
+
+.calculator-options button.active {
+  border-color: var(--green);
+
+  color: var(--green);
+
+  background:
+    rgba(0, 217, 166, 0.05);
+}
+
+.calculator-row {
+  display: flex;
+
+  justify-content: space-between;
+
+  padding: 15px 0;
+
+  border-bottom:
+    1px solid #17212c;
+
+  color: var(--muted);
+}
+
+.calculator-row strong {
+  color: white;
+}
+
+.calculator-row.total {
+  border: none;
+
+  color: white;
+
+  font-size: 17px;
+}
+
+.calculator-row.total strong {
+  color: var(--green);
+}
+
+/* =====================================================
+   CHARGE GUIDE
+===================================================== */
+
+.charge-guide-section {
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding: 100px 30px;
+}
+
+.charge-guide-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 15px;
+}
+
+.charge-guide-card {
+  min-height: 210px;
+
+  padding: 27px;
+
+  border:
+    1px solid var(--border);
+
+  border-radius: 12px;
+
+  background: var(--card);
+
+  transition: 0.2s;
+}
+
+.charge-guide-card:hover {
+  transform: translateY(-3px);
+
+  border-color:
+    rgba(0, 217, 166, 0.5);
+}
+
+.charge-number {
+  color: var(--green);
+
+  font-size: 11px;
+
+  letter-spacing: 1px;
+}
+
+.charge-guide-card h3 {
+  margin-top: 25px;
+
+  font-size: 19px;
+}
+
+.charge-guide-card p {
+  color: var(--muted);
+
+  line-height: 1.7;
+}
+
+/* =====================================================
+   VERODHA TOOLS
+===================================================== */
+
+.verodha-tools-section {
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding: 100px 30px;
+}
+
+.verodha-tools-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 15px;
+}
+
+.verodha-tool-card {
+  padding: 25px;
+
+  border:
+    1px solid var(--border);
+
+  border-radius: 12px;
+
+  background: var(--card);
+}
+
+.tool-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 45px;
+  height: 45px;
+
+  border-radius: 9px;
+
+  background:
+    rgba(0, 217, 166, 0.09);
+
+  color: var(--green);
+
+  font-weight: 700;
+}
+
+.verodha-tool-card h3 {
+  margin-top: 25px;
+}
+
+.verodha-tool-card p {
+  min-height: 75px;
+
+  color: var(--muted);
+
+  line-height: 1.6;
+}
+
+.verodha-tool-card button {
+  padding: 0;
+
+  border: none;
+
+  background: none;
+
+  color: var(--green);
+
+  cursor: pointer;
+}
+
+.verodha-tool-card button span {
+  margin-left: 8px;
+}
+
+/* =====================================================
+   WHY VERODHA
+===================================================== */
+
+.why-verodha-section {
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding: 100px 30px;
+}
+
+.why-verodha-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 15px;
+}
+
+.why-verodha-card {
+  padding: 27px;
+
+  border:
+    1px solid var(--border);
+
+  border-radius: 12px;
+
+  background: var(--card);
+}
+
+.reason-number {
+  color: var(--green);
+
+  font-size: 11px;
+
+  letter-spacing: 1px;
+}
+
+.why-verodha-card h3 {
+  margin-top: 25px;
+}
+
+.why-verodha-card p {
+  color: var(--muted);
+
+  line-height: 1.7;
+}
+
+.pricing-final-message {
+  max-width: 750px;
+
+  margin: 100px auto 0;
+
+  padding: 55px 30px;
+
+  text-align: center;
+
+  border:
+    1px solid var(--border);
+
+  border-radius: 15px;
+
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(0, 217, 166, 0.08),
+      transparent 65%
+    );
+}
+
+.pricing-final-message > span {
+  color: var(--green);
+
+  font-size: 10px;
+
+  letter-spacing: 1.5px;
+}
+
+.pricing-final-message h3 {
+  margin: 20px 0;
+
+  font-size: 38px;
+
+  line-height: 1;
+}
+
+.pricing-final-message p {
+  color: var(--muted);
+
+  line-height: 1.7;
+}
+
+/* =====================================================
+   FAQ
+===================================================== */
+
+.pricing-faq-section {
+  max-width: 1000px;
+
+  margin: 0 auto;
+
+  padding: 100px 30px 130px;
+}
+
+.faq-container {
+  border-top:
+    1px solid var(--border);
+}
+
+.faq-item {
+  border-bottom:
+    1px solid var(--border);
+}
+
+.faq-item button {
+  width: 100%;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 24px 5px;
+
+  border: none;
+
+  background: transparent;
+
+  color: white;
+
+  font-size: 16px;
+
+  text-align: left;
+
+  cursor: pointer;
+}
+
+.faq-icon {
+  color: var(--green);
+
+  font-size: 23px;
+}
+
+.faq-answer {
+  padding:
+    0
+    40px
+    24px
+    5px;
+
+  color: var(--muted);
+
+  line-height: 1.7;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 950px) {
+
+  .product-tabs {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+  .pricing-plans-grid {
+    grid-template-columns:
+      1fr;
+  }
+
+  .charge-guide-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+  .verodha-tools-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+  .why-verodha-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+  .brokerage-content {
+    grid-template-columns:
+      1fr;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .pricing-hero {
+    padding:
+      90px
+      20px
+      70px;
+  }
+
+  .pricing-hero h1 {
+    letter-spacing: -3px;
+  }
+
+  .pricing-hero-actions {
+    flex-direction: column;
+  }
+
+  .pricing-quick-stats {
+    flex-direction: column;
+  }
+
+  .quick-stat {
+    border-right: none;
+
+    border-bottom:
+      1px solid var(--border);
+  }
+
+  .quick-stat:last-child {
+    border-bottom: none;
+  }
+
+  .product-tabs {
+    grid-template-columns:
+      1fr;
+  }
+
+  .product-pricing-content {
+    flex-direction: column;
+  }
+
+  .product-charge {
+    border-left: none;
+
+    border-top:
+      1px solid var(--border);
+
+    padding:
+      25px 0 0;
+  }
+
+  .charge-guide-grid,
+  .verodha-tools-grid,
+  .why-verodha-grid {
+    grid-template-columns:
+      1fr;
+  }
+
+  .pricing-section-heading h2 {
+    font-size: 43px;
+  }
+
+}
