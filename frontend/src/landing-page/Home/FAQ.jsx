@@ -1,5 +1,6 @@
 import React, { useState } from "react";
-
+// import { Link } from "react-router-dom";
+// import Support from "../Support/Support";
 const FAQ = () => {
   const [openIndex, setOpenIndex] = useState(0);
   const [search, setSearch] = useState("");
@@ -139,10 +140,9 @@ const FAQ = () => {
                   key={faq.question}
                   className={`
                     overflow-hidden rounded-xl border transition-all duration-300
-                    ${
-                      isOpen
-                        ? "border-[#00d09c]/40 bg-[#101b20] shadow-[0_10px_35px_rgba(0,208,156,0.06)]"
-                        : "border-white/8 bg-[#111722] hover:border-white/15"
+                    ${isOpen
+                      ? "border-[#00d09c]/40 bg-[#101b20] shadow-[0_10px_35px_rgba(0,208,156,0.06)]"
+                      : "border-white/8 bg-[#111722] hover:border-white/15"
                     }
                   `}
                 >
@@ -159,10 +159,9 @@ const FAQ = () => {
                       <span
                         className={`
                           hidden h-8 w-8 shrink-0 items-center justify-center rounded-lg text-xs font-bold sm:flex
-                          ${
-                            isOpen
-                              ? "bg-[#00d09c]/15 text-[#00d09c]"
-                              : "bg-white/5 text-[#667085]"
+                          ${isOpen
+                            ? "bg-[#00d09c]/15 text-[#00d09c]"
+                            : "bg-white/5 text-[#667085]"
                           }
                         `}
                       >
@@ -177,10 +176,9 @@ const FAQ = () => {
                         <h3
                           className={`
                             text-sm font-semibold transition-colors md:text-base
-                            ${
-                              isOpen
-                                ? "text-white"
-                                : "text-[#d7dce4]"
+                            ${isOpen
+                              ? "text-white"
+                              : "text-[#d7dce4]"
                             }
                           `}
                         >
@@ -195,10 +193,9 @@ const FAQ = () => {
                       className={`
                         flex h-8 w-8 shrink-0 items-center justify-center rounded-full
                         transition-all duration-300
-                        ${
-                          isOpen
-                            ? "rotate-180 bg-[#00d09c] text-[#06100d]"
-                            : "bg-white/5 text-[#8c95a5]"
+                        ${isOpen
+                          ? "rotate-180 bg-[#00d09c] text-[#06100d]"
+                          : "bg-white/5 text-[#8c95a5]"
                         }
                       `}
                     >
@@ -211,10 +208,9 @@ const FAQ = () => {
                   <div
                     className={`
                       grid transition-all duration-300 ease-in-out
-                      ${
-                        isOpen
-                          ? "grid-rows-[1fr] opacity-100"
-                          : "grid-rows-[0fr] opacity-0"
+                      ${isOpen
+                        ? "grid-rows-[1fr] opacity-100"
+                        : "grid-rows-[0fr] opacity-0"
                       }
                     `}
                   >
@@ -270,6 +266,7 @@ const FAQ = () => {
           </p>
 
           <button
+            // onClick={() => navigate('/Support/components/ContactSupport')}
             className="mt-5 rounded-lg bg-[#00d09c] px-6 py-3 text-sm font-bold text-[#06100d] transition hover:bg-[#00e6ad] hover:shadow-[0_0_25px_rgba(0,208,156,0.2)]"
           >
             Contact Support

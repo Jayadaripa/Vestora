@@ -4,24 +4,20 @@
 ===================================================== */
 
 .pricing-page {
-  --bg: #070b11;
-  --card: #0b111a;
-  --card-light: #0e151f;
-  --border: #202b38;
-  --border-light: #293646;
-  --text: #f5f7fa;
-  --muted: #8190a5;
-  --muted-light: #a5b0bf;
-  --green: #00d9a6;
-  --green-dark: #00b88b;
+  --bg: #080b11;
+  --card: #101620;
+  --card-light: #111722;
+  --border: rgba(255,255,255,0.08);
+  --border-light: rgba(255,255,255,0.15);
+  --text: #ffffff;
+  --muted: #8c95a5;
+  --muted-light: #b1b8c5;
+  --green: #00d09c;
+  --green-dark: #00b389;
 
   min-height: 100vh;
   background: var(--bg);
   color: var(--text);
-
-  font-family: Inter, Arial, sans-serif;
-
-  overflow: hidden;
 }
 
 .pricing-page * {
@@ -52,8 +48,10 @@
 
   padding: 7px 14px;
 
-  border: 1px solid rgba(0, 217, 166, 0.5);
+  border: 1px solid rgba(0, 208, 156, 0.25);
   border-radius: 50px;
+
+  background: rgba(0, 208, 156, 0.1);
 
   color: var(--green);
 
@@ -107,10 +105,10 @@
 }
 
 .pricing-primary-btn:hover {
-  transform: translateY(-2px);
+  background: var(--green-dark);
 
   box-shadow:
-    0 12px 35px rgba(0, 217, 166, 0.18);
+    0 0 25px rgba(0, 208, 156, 0.2);
 }
 
 .pricing-secondary-btn {
@@ -154,8 +152,10 @@
 
   padding: 8px 15px;
 
-  border: 1px solid rgba(0, 217, 166, 0.45);
+  border: 1px solid rgba(0, 208, 156, 0.25);
   border-radius: 50px;
+
+  background: rgba(0, 208, 156, 0.1);
 
   color: var(--green);
 
@@ -255,7 +255,7 @@
 }
 
 .quick-stat span {
-  color: #66758a;
+  color: #667085;
 
   font-size: 11px;
 
@@ -319,7 +319,7 @@
   border-color: var(--green);
 
   background:
-    rgba(0, 217, 166, 0.055);
+    rgba(0, 208, 156, 0.055);
 
   color: white;
 }
@@ -336,7 +336,7 @@
   border-radius: 9px;
 
   background:
-    rgba(0, 217, 166, 0.1);
+    rgba(0, 208, 156, 0.1);
 
   color: var(--green);
 
@@ -374,7 +374,7 @@
   border-radius: 12px;
 
   background:
-    rgba(0, 217, 166, 0.1);
+    rgba(0, 208, 156, 0.1);
 
   color: var(--green);
 
@@ -444,7 +444,7 @@
 }
 
 .product-charge > span {
-  color: #68778b;
+  color: #667085;
 
   font-size: 12px;
 }
@@ -460,7 +460,7 @@
 }
 
 .product-charge small {
-  color: #64748b;
+  color: #667085;
 }
 
 /* =====================================================
@@ -502,7 +502,7 @@
 
   box-shadow:
     0 0 50px
-    rgba(0, 217, 166, 0.06);
+    rgba(0, 208, 156, 0.06);
 }
 
 .popular-label {
@@ -553,7 +553,7 @@
 
   margin-bottom: 25px;
 
-  color: #64748b;
+  color: #667085;
 
   font-size: 11px;
 }
@@ -567,7 +567,7 @@
 }
 
 .pricing-plan-card h4 {
-  color: #8391a4;
+  color: #b1b8c5;
 
   font-size: 12px;
 
@@ -634,7 +634,7 @@
 }
 
 .comparison-table th {
-  background: #0d141e;
+  background: #111722;
 
   color: white;
 
@@ -656,7 +656,7 @@
 
 .highlight-column {
   background:
-    rgba(0, 217, 166, 0.035);
+    rgba(0, 208, 156, 0.035);
 }
 
 .comparison-check {
@@ -666,7 +666,7 @@
 }
 
 .comparison-dash {
-  color: #3b4654;
+  color: rgba(255,255,255,0.2);
 }
 
 /* =====================================================
@@ -726,7 +726,7 @@
 }
 
 .calculator-card-header > div > span {
-  color: #66758a;
+  color: #667085;
 
   font-size: 10px;
 
@@ -759,7 +759,7 @@
 
   margin: 18px 0 7px;
 
-  color: #738196;
+  color: #667085;
 
   font-size: 12px;
 }
@@ -774,7 +774,7 @@
 
   border-radius: 7px;
 
-  background: #070b11;
+  background: #080b11;
 }
 
 .calculator-input span {
@@ -816,7 +816,7 @@
 
   border-radius: 7px;
 
-  background: #070b11;
+  background: #080b11;
 
   color: var(--muted);
 
@@ -829,7 +829,7 @@
   color: var(--green);
 
   background:
-    rgba(0, 217, 166, 0.05);
+    rgba(0, 208, 156, 0.05);
 }
 
 .calculator-row {
@@ -840,7 +840,7 @@
   padding: 15px 0;
 
   border-bottom:
-    1px solid #17212c;
+    1px solid rgba(255,255,255,0.06);
 
   color: var(--muted);
 }
@@ -901,7 +901,7 @@
   transform: translateY(-3px);
 
   border-color:
-    rgba(0, 217, 166, 0.5);
+    rgba(0, 208, 156, 0.4);
 }
 
 .charge-number {
@@ -968,7 +968,7 @@
   border-radius: 9px;
 
   background:
-    rgba(0, 217, 166, 0.09);
+    rgba(0, 208, 156, 0.09);
 
   color: var(--green);
 
@@ -1070,7 +1070,7 @@
   background:
     radial-gradient(
       circle at center,
-      rgba(0, 217, 166, 0.08),
+      rgba(0, 208, 156, 0.08),
       transparent 65%
     );
 }

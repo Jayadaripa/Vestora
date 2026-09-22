@@ -71,10 +71,10 @@ const VerodhaTools = () => {
 
             <p>{tool.description}</p>
 
-            <button>
-              {tool.action}
+            {/* <button> */}
+              {/* {tool.action}
               <span>→</span>
-            </button>
+            </button> */}
 
           </div>
         ))}

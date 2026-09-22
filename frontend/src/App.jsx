@@ -6,7 +6,8 @@ import About from "./landing-page/About/About";
 import Signup from "./landing-page/SignUp/Signup";
 import Support from "./landing-page/Support/Support";
 import Pricing from "./landing-page/Pricing/Pricing";
-
+import Products from "./landing-page/Products/Products";
+import Login from "./landing-page/Login/Login";
 const App = () => {
   return (
     <BrowserRouter>
@@ -22,6 +23,10 @@ const App = () => {
         <Route path="/signup" element={<Signup />} />
 
         <Route path="/pricing" element={<Pricing />} />
+
+         <Route path="/products" element={<Products />} />
+
+         <Route path="/login" element={<Login />} />
 
       </Routes>
 

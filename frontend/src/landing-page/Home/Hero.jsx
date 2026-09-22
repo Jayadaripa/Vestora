@@ -1,9 +1,10 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 const Hero = () => {
   return (
     <section className="w-full bg-[#080b11] text-white">
-      
+
       {/* Hero Container */}
       <div className="max-w-[1440px] mx-auto px-20 py-20">
 
@@ -71,9 +72,11 @@ const Hero = () => {
             {/* Buttons */}
             <div className="flex flex-wrap items-center gap-4 mt-9">
 
-              <button className="px-7 py-3.5 rounded-lg bg-[#00d09c] text-[#06100d] font-bold hover:bg-[#00e6ad] transition-all duration-200 hover:-translate-y-0.5">
+              <Link
+                to="/signup"
+                className="px-7 py-3.5 rounded-lg border border-white/15 bg-[#0c1119] text-white font-semibold hover:border-[#00d09c] hover:text-[#00d09c] transition-all duration-200">
                 Start Trading
-              </button>
+              </Link>
 
               <button className="px-7 py-3.5 rounded-lg border border-white/15 bg-[#0c1119] text-white font-semibold hover:border-[#00d09c] hover:text-[#00d09c] transition-all duration-200">
                 Watch Demo

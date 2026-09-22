@@ -1,1 +1,6 @@
 @import "tailwindcss";
+
+/* index.css */
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
